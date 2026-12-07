@@ -8,6 +8,10 @@ A Windows desktop session timer and billing-record tool built for recording stud
 
 ![GuapClock main session timer](screenshots/booth-time-clock-main.png)
 
+## Portfolio context
+
+A business-oriented desktop application prototype focused on session tracking, file organization, and billing records. This beta is a portfolio demonstration, not a certified accounting system.
+
 ## What it solves
 
 Studio time can become difficult to track when a session is moving quickly. GuapClock gives everyone in the room one clear timer and automatically connects the session to the correct artist, producer, folders, and invoice record.
